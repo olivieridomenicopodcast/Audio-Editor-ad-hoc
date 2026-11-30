@@ -1,0 +1,218 @@
+{
+ "v": 1,
+ "id": "pmx2u99sfhywo",
+ "nome": "Turrini 7",
+ "aggiornato": 1796018097180,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx2updmr1",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 0.7406249999999988,
+   "off": 19.412687500000004,
+   "dur": 7.430666666666666,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2upohb2",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 8.515041666666663,
+   "off": 27.708979166666673,
+   "dur": 22.32824999999999,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uq8kj3",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 31.165166666666657,
+   "off": 50.54816666666666,
+   "dur": 3.596791666666654,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uqdvn4",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 35.101020833333315,
+   "off": 55.07933333333332,
+   "dur": 5.312458333333339,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uqn025",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 40.61347916666666,
+   "off": 61.112104166666654,
+   "dur": 3.5133333333333354,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uqs9u6",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 44.326812499999996,
+   "off": 65.28168749999999,
+   "dur": 6.091999999999999,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uqyov7",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 50.7406875,
+   "off": 72.23618749999999,
+   "dur": 6.491458333333313,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2ur6958",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 57.43214583333332,
+   "off": 79.36670833333329,
+   "dur": 2.1455208333333218,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2urah59",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 59.90110416666664,
+   "off": 82.08097916666662,
+   "dur": 1.9286249999999896,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2urgesa",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 62.02972916666664,
+   "off": 84.3205416666666,
+   "dur": 6.224749999999972,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2urphsb",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 68.45447916666662,
+   "off": 91.06872916666657,
+   "dur": 1.5045208333333449,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2urxgsc",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 70.15899999999996,
+   "off": 92.89356249999992,
+   "dur": 12.068437500000016,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uscxgd",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 82.42743749999998,
+   "off": 105.41824999999993,
+   "dur": 1.4197291666666416,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2ush2oe",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 83.93154166666659,
+   "off": 107.22079166666657,
+   "dur": 2.6444791666666987,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2uso4of",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 86.77602083333329,
+   "off": 110.40277083333326,
+   "dur": 6.988000000000014,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx2usvakg",
+   "src": "scmx2u9htq0",
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "start": 94.15620833333331,
+   "off": 117.99077083333327,
+   "dur": 593.7388958333335,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx2u9htq0": {
+   "nome": "Turrini Ep07 Agostini e Rossi_002",
+   "durata": 711.7296666666666,
+   "canali": 1,
+   "bytes": 102493890
+  }
+ },
+ "magnete": true,
+ "magneteDist": true,
+ "pps": 60,
+ "t": 93.7640208333333,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}
