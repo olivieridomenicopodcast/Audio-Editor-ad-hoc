@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "id": "pmx38jk7wx4oa",
+ "nome": "Turrini 9",
+ "aggiornato": 1796043574154,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx39yuva1",
+   "src": "scmx39yuqk0",
+   "nome": "Turrini Ep09 Pellegrini Paltrinieri_004",
+   "start": 0,
+   "off": 2.36875,
+   "dur": 637.9795833333334,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx39yuqk0": {
+   "nome": "Turrini Ep09 Pellegrini Paltrinieri_004",
+   "durata": 640.3483333333334,
+   "canali": 1,
+   "bytes": 92214978
+  }
+ },
+ "magnete": true,
+ "magneteDist": true,
+ "pps": 60,
+ "t": 2.503125,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "id": "pmx3acqyekhv5",
+ "nome": "step 7 lamacupa",
+ "aggiornato": 1796044231910,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx3acvw51",
+   "src": "scmx3acve80",
+   "nome": "lamacupa",
+   "start": 0,
+   "off": 1.20625,
+   "dur": 1704.11375,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx3acve80": {
+   "nome": "lamacupa",
+   "durata": 1705.32,
+   "canali": 1,
+   "bytes": 327421484
+  }
+ },
+ "magnete": true,
+ "magneteDist": true,
+ "pps": 60,
+ "t": 1.4203125,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}

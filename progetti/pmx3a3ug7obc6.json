@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "id": "pmx3a3ug7obc6",
+ "nome": "Turrini 10",
+ "aggiornato": 1796043818789,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx3a46w82",
+   "src": "scmx3a3zen0",
+   "nome": "Turrini Ep10 Fosbury_005",
+   "start": 0,
+   "off": 6.531958333333333,
+   "dur": 710.0190416666667,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx3a3zen0": {
+   "nome": "Turrini Ep10 Fosbury_005",
+   "durata": 716.551,
+   "canali": 1,
+   "bytes": 103188176
+  }
+ },
+ "magnete": true,
+ "magneteDist": true,
+ "pps": 60,
+ "t": 0,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}
