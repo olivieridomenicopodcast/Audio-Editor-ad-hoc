@@ -1,0 +1,195 @@
+{
+ "v": 1,
+ "id": "pmx3eyalonxwc",
+ "nome": "le intro di ottaviani",
+ "aggiornato": 1796052521100,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx3ezvmx3",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 0,
+   "off": 24.950229166666663,
+   "dur": 2.1653333333333293,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f02pq4",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 2.1653333333333293,
+   "off": 29.33899999999999,
+   "dur": 21.531999999999996,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f0uwt6",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 28.23639583333333,
+   "off": 59.10979166666664,
+   "dur": 2.667083333333334,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f2tcja",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 31.70347916666666,
+   "off": 98.80291666666668,
+   "dur": 13.542708333333337,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f3cb6b",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 45.44618750000001,
+   "off": 112.5628125,
+   "dur": 9.083999999999996,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f3ytad",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 59.359874999999995,
+   "off": 140.58310416666666,
+   "dur": 3.331499999999984,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f4juuf",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 63.299187499999974,
+   "off": 158.26491666666664,
+   "dur": 28.97999999999999,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f5jxgh",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 96.06043749999996,
+   "off": 195.9279791666666,
+   "dur": 1.996791666666624,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f817qn",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 98.43691666666662,
+   "off": 243.58081249999984,
+   "dur": 10.19066666666663,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f8bx0o",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 108.82758333333327,
+   "off": 254.39179166666645,
+   "dur": 8.679041666666578,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f8znqr",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 117.90662499999985,
+   "off": 280.0782291666664,
+   "dur": 9.014666666666642,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f9ff7t",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 131.42285416666647,
+   "off": 293.1403749999998,
+   "dur": 2.0630000000000734,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3f9klou",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 133.68585416666653,
+   "off": 296.2549374999998,
+   "dur": 10.921229166666677,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx3fa3quv",
+   "src": "scmx3eyz190",
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "start": 144.6133333333332,
+   "off": 315.1076041666665,
+   "dur": 16.369125000000082,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx3eyz190": {
+   "nome": "Intro Puntate - Marta Ottaviani ",
+   "durata": 342.63366666666667,
+   "canali": 2,
+   "bytes": 98678756
+  }
+ },
+ "magnete": true,
+ "magneteDist": true,
+ "pps": 60,
+ "t": 160.98245833333328,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}
