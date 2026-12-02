@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "id": "pmx6347lt4wvy",
+ "nome": "step 8",
+ "aggiornato": 1796214583307,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx63pn8a1",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 0,
+   "off": 0,
+   "dur": 4.4083958333333335,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63pvxe2",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 4.933395833333334,
+   "off": 5.163083333333333,
+   "dur": 2.5647708333333323,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63q57i3",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 7.698166666666666,
+   "off": 8.468479166666665,
+   "dur": 2.2336458333333313,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63qaj44",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 10.131812499999997,
+   "off": 11.041187499999996,
+   "dur": 3.3902083333333355,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63qgnr5",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 13.939208333333331,
+   "off": 16.425145833333332,
+   "dur": 18.01991666666666,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63qyuh6",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 32.41224999999999,
+   "off": 35.12162499999999,
+   "dur": 5.896437500000005,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63rbjg7",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 38.5086875,
+   "off": 42.62274999999999,
+   "dur": 22.931999999999988,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63ruvn8",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 61.64068749999999,
+   "off": 66.94068749999998,
+   "dur": 5.367895833333328,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63s3pr9",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 67.20858333333332,
+   "off": 73.1038958333333,
+   "dur": 2.8990416666666476,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx63saada",
+   "src": "scmx63pn3b0",
+   "nome": "colle_di_seta",
+   "start": 70.10762499999997,
+   "off": 76.00293749999994,
+   "dur": 780.3270625000002,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx63pn3b0": {
+   "nome": "colle_di_seta",
+   "durata": 856.33,
+   "canali": 1,
+   "bytes": 164415404
+  }
+ },
+ "magnete": true,
+ "magneteDist": true,
+ "pps": 60,
+ "t": 70.10762499999997,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}
