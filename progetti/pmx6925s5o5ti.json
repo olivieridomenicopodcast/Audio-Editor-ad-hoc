@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "id": "pmx6925s5o5ti",
+ "nome": "Da rold 8",
+ "aggiornato": 1796223450174,
+ "rate": 48000,
+ "clips": [
+  {
+   "id": "cmx692c091",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 0,
+   "off": 0,
+   "dur": 1389.351,
+   "fadeIn": 0,
+   "fadeOut": 0
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmx692bts0": {
+   "nome": "Da Rold_Ep08",
+   "durata": 1389.351,
+   "canali": 1,
+   "bytes": 200071362
+  }
+ },
+ "magnete": true,
+ "magneteDist": false,
+ "pps": 60,
+ "t": 0,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}
