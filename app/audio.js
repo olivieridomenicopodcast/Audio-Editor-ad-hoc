@@ -168,3 +168,53 @@ export function codificaWav(buf, bit = 24) {
   }
   return new Blob([ab], { type: 'audio/wav' });
 }
+
+/* ---------- MP3 (lamejs, caricato solo quando serve) ---------- */
+let lameP = null;
+/** Carica il codificatore MP3 (vendor/lame.min.js, LAME via lamejs, LGPL) la prima volta che serve. */
+export function caricaLame() {
+  if (window.lamejs?.Mp3Encoder) return Promise.resolve(window.lamejs);
+  if (!lameP) {
+    lameP = new Promise((ok, ko) => {
+      const el = document.createElement('script');
+      el.src = 'vendor/lame.min.js';
+      el.onload = () => (window.lamejs?.Mp3Encoder ? ok(window.lamejs) : (lameP = null, ko(new Error('codificatore MP3 non disponibile'))));
+      el.onerror = () => { lameP = null; ko(new Error('codificatore MP3 non caricato (sei offline e non è ancora salvato?)')); };
+      document.head.appendChild(el);
+    });
+  }
+  return lameP;
+}
+
+const RATE_MP3 = [32000, 44100, 48000];
+
+/**
+ * Codifica in MP3 un AudioBuffer (o l'oggetto di renderizzaDiretto). L'MP3 è compresso: NON è identico all'originale.
+ * Frequenze diverse da 32/44,1/48 kHz vengono ricampionate (44,1 se ≤ 44,1 kHz, altrimenti 48). Max 2 canali.
+ * progresso(0..1) viene chiamato a ogni blocco. Ritorna { blob, rate }.
+ */
+export async function codificaMp3(buf, kbps = 192, progresso = () => {}) {
+  const lame = await caricaLame();
+  let b = buf, rate = buf.sampleRate;
+  if (!RATE_MP3.includes(rate)) {
+    rate = rate <= 44100 ? 44100 : 48000;
+    const ab = new AudioBuffer({ length: buf.length, numberOfChannels: buf.numberOfChannels, sampleRate: buf.sampleRate });
+    for (let ch = 0; ch < buf.numberOfChannels; ch++) ab.copyToChannel(buf.getChannelData(ch), ch);
+    b = await ricampiona(ab, rate);
+  }
+  const nc = Math.min(2, b.numberOfChannels);
+  const enc = new lame.Mp3Encoder(nc, rate, kbps);
+  const L = b.getChannelData(0), R = nc === 2 ? b.getChannelData(1) : null;
+  const a16 = (f, a, z) => { const o = new Int16Array(z - a); for (let i = 0; i < o.length; i++) { const x = Math.max(-1, Math.min(1, f[a + i])); o[i] = x < 0 ? x * 32768 : x * 32767; } return o; };
+  const BLOCCO = 1152 * 40, out = [];
+  for (let i = 0; i < L.length; i += BLOCCO) {
+    const z = Math.min(L.length, i + BLOCCO);
+    const m = enc.encodeBuffer(a16(L, i, z), R ? a16(R, i, z) : undefined);
+    if (m.length) out.push(m);
+    progresso(z / L.length);
+    await new Promise((r) => setTimeout(r, 0)); // lascia respirare l'interfaccia
+  }
+  const fine = enc.flush();
+  if (fine.length) out.push(fine);
+  return { blob: new Blob(out, { type: 'audio/mpeg' }), rate };
+}

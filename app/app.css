@@ -112,3 +112,4 @@ dialog input[type=range]:disabled{opacity:.35}
 .mani.clip-i{right:auto;left:58px}
 .mani.clip-f{right:auto;left:108px}
 .mini:disabled{opacity:.35}
+dialog label[hidden]{display:none}

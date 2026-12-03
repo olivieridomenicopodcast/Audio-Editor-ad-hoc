@@ -76,12 +76,18 @@
     <label>Nome del file<input id="e-nome" type="text" autocomplete="off"></label>
     <label>Cosa esportare
       <select id="e-tipo">
-        <option value="wav">Un solo WAV (montaggio finito)</option>
+        <option value="wav">Un solo file (montaggio finito)</option>
         <option value="zip">Clip separate in uno zip (per Pro Tools)</option>
       </select>
     </label>
-    <label>Qualità
+    <label id="e-l-formato">Formato
+      <select id="e-formato"><option value="wav">WAV (identico all'originale)</option><option value="mp3">MP3 (più leggero, compresso)</option></select>
+    </label>
+    <label id="e-l-bit">Qualità WAV
       <select id="e-bit"><option value="24">24 bit</option><option value="16">16 bit</option><option value="32">32 bit float</option></select>
+    </label>
+    <label id="e-l-kbps" hidden>Qualità MP3
+      <select id="e-kbps"><option value="128">128 kbps (voce, leggero)</option><option value="192" selected>192 kbps</option><option value="256">256 kbps</option><option value="320">320 kbps (massima)</option></select>
     </label>
     <p id="e-stima" class="nota"></p>
     <div class="pulsanti"><button value="annulla" class="btn">Annulla</button><button id="e-vai" value="ok" class="btn pieno">Esporta</button></div>

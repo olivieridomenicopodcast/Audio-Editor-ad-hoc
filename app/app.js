@@ -1,7 +1,7 @@
 // app.js - interfaccia dell'editor: timeline su canvas, gesti, riproduzione, esportazione.
 import { BUILD } from './build.js';
 import * as M from './modello.js';
-import { contesto, decodificaFile, ricampiona, calcolaPicchi, programma, renderizzaDiretto, codificaWav } from './audio.js';
+import { contesto, decodificaFile, ricampiona, calcolaPicchi, programma, renderizzaDiretto, codificaWav, codificaMp3 } from './audio.js';
 import { metaLeggi, metaSalva, metaElimina, progettiTutti, progettoLeggi, progettoSalva, progettoElimina, audioSalva, audioLeggi, audioElimina, audioChiavi, tuttoSvuota } from './idb.js';
 import { leggiConfig, salvaConfig, controllaConfig, spiegaErrore, provaToken, leggiRemoti, pushProgetti } from './github.js';
 import { zipStore } from './zip.js';
@@ -809,12 +809,24 @@ async function importa(files) {
 /* ---------- esportazione ---------- */
 const dEsp = doc('#d-esporta');
 const canaliOut = () => (Object.values(S.sorgenti).some((s) => s.canali > 1) ? 2 : 1);
+/** Formato scelto: lo zip delle clip separate è sempre WAV (serve per Pro Tools); l'MP3 vale solo per «un solo file». */
+const formatoScelto = () => ($('#e-tipo').value === 'zip' ? 'wav' : $('#e-formato').value);
 function stimaEsporta() {
-  const bit = +$('#e-bit').value, rate = S.rate;
-  const mb = totale() * rate * canaliOut() * (bit / 8) / 1048576;
-  $('#e-stima').textContent = `Durata ${tempo(totale(), 0)} · ${S.rate} Hz come l’originale · circa ${mb.toFixed(0)} MB${mb > 600 ? ' — è molto pesante per un telefono: prova 16 bit o esporta a pezzi.' : '.'}${$('#e-tipo').value === 'zip' ? ' Nello zip trovi anche posizioni.txt con l’inizio di ogni clip.' : ''}`;
+  const zip = $('#e-tipo').value === 'zip', mp3 = formatoScelto() === 'mp3';
+  if (zip) $('#e-formato').value = 'wav';
+  $('#e-formato').disabled = zip;
+  $('#e-l-bit').hidden = mp3; $('#e-l-kbps').hidden = !mp3;
+  let t;
+  if (mp3) {
+    const kbps = +$('#e-kbps').value, mb = totale() * kbps / 8 / 1024;
+    t = `Durata ${tempo(totale(), 0)} · circa ${mb.toFixed(mb < 10 ? 1 : 0).replace('.', ',')} MB. L’MP3 è compresso: il suono NON è identico all’originale (per Pro Tools usa il WAV). Codificato con LAME (lame.sourceforge.net).`;
+  } else {
+    const bit = +$('#e-bit').value, mb = totale() * S.rate * canaliOut() * (bit / 8) / 1048576;
+    t = `Durata ${tempo(totale(), 0)} · ${S.rate} Hz come l’originale · circa ${mb.toFixed(0)} MB${mb > 600 ? ' — è molto pesante per un telefono: prova 16 bit o esporta a pezzi.' : '.'}${zip ? ' Nello zip trovi anche posizioni.txt con l’inizio di ogni clip, e i file restano WAV.' : ''}`;
+  }
+  $('#e-stima').textContent = t;
 }
-for (const id of ['#e-bit', '#e-tipo']) $(id).addEventListener('change', stimaEsporta);
+for (const id of ['#e-bit', '#e-tipo', '#e-formato', '#e-kbps']) $(id).addEventListener('change', stimaEsporta);
 $('#esporta').onclick = () => {
   if (mancanti().length) { toast('Mancano dei file audio (progetto ripreso con Pull): importali di nuovo con lo stesso nome.', 6000); return; }
   $('#e-nome').value = S.nome;
@@ -828,7 +840,13 @@ dEsp.addEventListener('close', async () => {
   const bit = +$('#e-bit').value, rate = S.rate, canali = canaliOut();
   try {
     attesa('Calcolo il montaggio…'); await respira();
-    if ($('#e-tipo').value === 'wav') {
+    if ($('#e-tipo').value === 'wav' && formatoScelto() === 'mp3') {
+      const buf = renderizzaDiretto(S.clips, buffers, { rate, canali });
+      attesa('Preparo il codificatore MP3…'); await respira();
+      const r = await codificaMp3(buf, +$('#e-kbps').value, (f) => attesa(`Codifico l’MP3… ${Math.round(f * 100)}%`));
+      if (r.rate !== rate) toast(`Il progetto è a ${rate} Hz: per l’MP3 l’ho portato a ${r.rate} Hz.`, 6000);
+      await consegna(r.blob, nome + '.mp3');
+    } else if ($('#e-tipo').value === 'wav') {
       const buf = renderizzaDiretto(S.clips, buffers, { rate, canali });
       attesa('Creo il file WAV…'); await respira();
       await consegna(codificaWav(buf, bit), nome + '.wav');
@@ -848,7 +866,7 @@ dEsp.addEventListener('close', async () => {
     }
   } catch (err) {
     console.error(err);
-    toast('Esportazione non riuscita: forse il file è troppo grande per la memoria. Prova 16 bit o meno clip.', 5000);
+    toast(/MP3/.test(err?.message || '') ? `Non riesco a creare l’MP3: ${err.message}` : 'Esportazione non riuscita: forse il file è troppo grande per la memoria. Prova 16 bit o meno clip.', 6000);
   } finally { attesa(null); }
 });
 
