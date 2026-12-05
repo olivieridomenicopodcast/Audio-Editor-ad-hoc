@@ -2,7 +2,7 @@
  "v": 1,
  "id": "pmx6925s5o5ti",
  "nome": "Da rold 8",
- "aggiornato": 1796303651853,
+ "aggiornato": 1796307402556,
  "rate": 48000,
  "clips": [
   {
@@ -1607,10 +1607,107 @@
    "nome": "Da Rold_Ep08",
    "start": 723.0943555397591,
    "off": 1274.5859690880752,
-   "dur": 114.76503091192478,
+   "dur": 5.690361384730295,
    "fadeIn": 0,
    "fadeOut": 0,
-   "ftSx": 0.2
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7mxr4n6",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 729.5520734038518,
+   "off": 1321.1983672084343,
+   "dur": 6.103080516579439,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7my93b7",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 735.9740622876257,
+   "off": 1328.41186893866,
+   "dur": 7.919424523448129,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7mylaj8",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 743.7898131348543,
+   "off": 1336.720032354859,
+   "dur": 1.9883144088588551,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7myr0z9",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 746.0897184729264,
+   "off": 1339.4483226795664,
+   "dur": 0.9604694610617344,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7mz99pa",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 746.9538316957496,
+   "off": 1341.0563854019642,
+   "dur": 3.1316337758280497,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7mzxlub",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 750.4857803363129,
+   "off": 1345.662482931003,
+   "dur": 5.349136101357658,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7n0ay7c",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 756.2087055897239,
+   "off": 1351.407675363093,
+   "dur": 6.265068258839051,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmx7n10uvf",
+   "src": "scmx692bts0",
+   "nome": "Da Rold_Ep08",
+   "start": 762.8085167217447,
+   "off": 1379.995135324255,
+   "dur": 7.489288111253131,
+   "fadeIn": 0,
+   "fadeOut": 0.33354324315680695,
+   "ftSx": 0.2,
+   "ftDx": 0.2
   }
  ],
  "marcatori": [],
@@ -1625,7 +1722,7 @@
  "magnete": true,
  "magneteDist": true,
  "pps": 102.49488986820612,
- "t": 722.8943555397591,
+ "t": 770.2978048329978,
  "fadeTaglio": {
   "attivo": true,
   "ms": 200,

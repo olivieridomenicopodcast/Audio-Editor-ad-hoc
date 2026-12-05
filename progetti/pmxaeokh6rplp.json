@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "id": "pmxaeokh6rplp",
+ "nome": "Da rold 7",
+ "aggiornato": 1796474806434,
+ "rate": 44100,
+ "clips": [
+  {
+   "id": "cmxaep4r02",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 0,
+   "off": 21.870729166666663,
+   "dur": 10.005312499999995,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxaepov14",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 10.600624999999996,
+   "off": 43.56510416666666,
+   "dur": 1218.359181547619,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2
+  }
+ ],
+ "marcatori": [],
+ "sorgenti": {
+  "scmxaeoqlw0": {
+   "nome": "Da Rold_Ep07_NUOVA",
+   "durata": 1261.9242857142858,
+   "canali": 2,
+   "bytes": 222617880
+  }
+ },
+ "magnete": true,
+ "magneteDist": false,
+ "pps": 60,
+ "t": 9.589687499999995,
+ "fadeTaglio": {
+  "attivo": true,
+  "ms": 200,
+  "v2": true
+ }
+}
