@@ -2,7 +2,7 @@
  "v": 1,
  "id": "pmxaeokh6rplp",
  "nome": "Da rold 7",
- "aggiornato": 1796542996867,
+ "aggiornato": 1796544230511,
  "rate": 44100,
  "clips": [
   {
@@ -851,7 +851,79 @@
    "nome": "Da Rold_Ep07_NUOVA",
    "start": 244.19147916666643,
    "off": 384.1216249999999,
-   "dur": 877.8026607142857,
+   "dur": 5.3751041666666595,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxbk0s3g0",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 249.97283333333309,
+   "off": 390.16860416666657,
+   "dur": 0.8910833333333414,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxbk0v2t1",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 250.8201666666664,
+   "off": 391.6174999999999,
+   "dur": 5.874374999999986,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxbk12y02",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 257.17266666666643,
+   "off": 398.7246874999999,
+   "dur": 6.380374999999958,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxbk1cnw3",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 263.5530416666664,
+   "off": 405.10506249999986,
+   "dur": 2.537333333333322,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxbk1hpe4",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 266.2903749999997,
+   "off": 408.7861458333332,
+   "dur": 1.4205208333333417,
+   "fadeIn": 0,
+   "fadeOut": 0,
+   "ftSx": 0.2,
+   "ftDx": 0.2
+  },
+  {
+   "id": "cmxbk1qj95",
+   "src": "scmxaeoqlw0",
+   "nome": "Da Rold_Ep07_NUOVA",
+   "start": 267.91089583333303,
+   "off": 411.5441666666665,
+   "dur": 850.3801190476191,
    "fadeIn": 0,
    "fadeOut": 0,
    "ftSx": 0.2
@@ -869,7 +941,7 @@
  "magnete": true,
  "magneteDist": true,
  "pps": 60,
- "t": 243.72272916666643,
+ "t": 267.71089583333304,
  "fadeTaglio": {
   "attivo": true,
   "ms": 200,
