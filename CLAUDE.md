@@ -6,6 +6,13 @@ Rispondi in italiano. Proprietario: Niky (Domenico Olivieri).
 - Stessa identità visiva di DomePodcast Studio: colori e font **solo** da `assets/brand.css` (viola `#2E1976`, arancione `#EE8F4D`, giallo-arancio `#F4B162`, lilla `#A98BEE`; Staatliches per i titoli, Libre Baskerville per i testi). Nessun @import da internet.
 - Tono dei testi: diretto e caldo, dai del tu.
 
+## Roadmap del programma desktop («il mio Pro Tools personale»)
+- **Fonte di verità:** il documento «Roadmap – il mio Pro Tools personale» (Claude Docs, privato di Niky): https://claude.ai/artifact/3zAYpUtVHXaW4HDpbqbK3R (id documento: `182d8e86-a58a-4bab-9a07-19a26d575664`). Contiene le tappe, la lista «Dove siamo» e le decisioni prese.
+- **Quando Niky dice «iniziamo la prossima tappa»** (o simile): non fargli ricordare niente. Leggi il documento con gli strumenti dei Docs, trova la prima tappa non spuntata in «Dove siamo», spiega in due righe cosa farai, fallo, e **alla fine aggiorna il documento** (spunta la tappa, scrivi le decisioni prese e il prossimo passo) e lo stato qui sotto.
+- Se in una sessione gli strumenti dei Docs non ci sono: dillo a Niky e usa lo stato qui sotto; non inventare lo stato delle tappe.
+- **Stato (9 dicembre 2026):** roadmap scritta, nessuna tappa iniziata. Prossimo passo: **Tappa 0** (valutare SoundCraft e decidere la base). Decisioni prese: nessuna.
+- Questo repository è la web app. Il programma desktop vivrà in un repository nuovo (da creare alla Tappa 1): quando esiste, copia lì questa sezione.
+
 ## Cos'è
 PWA (si pubblica con GitHub Pages da `main`, cartella root) per **montare l'audio dal telefono** quando Niky è in giro: taglio, magnete (ripple + snap), crossfade, fade, marcatori, accorcia-pause, export WAV. Il lavoro vero (sonorizzazione, mix) lo fa poi su Pro Tools: l'app serve solo a risparmiare tempo sul montaggio. Non aggiungere effetti, mix o registrazione se Niky non li chiede.
 
